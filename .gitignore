@@ -1,0 +1,5 @@
+firebase-debug.log
+.claude/
+.env
+__pycache__/
+*.pyc

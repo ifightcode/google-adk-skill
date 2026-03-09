@@ -1,0 +1,20 @@
+[
+  {
+    "name": "basic-weather-agent",
+    "prompt": "Help me create a basic Google ADK agent that can look up weather data",
+    "expected_keywords": ["Agent", "FunctionTool", "get_weather", "__init__.py", "output_schema", "tools", "google.adk"],
+    "description": "Tests ability to scaffold a basic agent with a custom FunctionTool"
+  },
+  {
+    "name": "multi-agent-research-writer",
+    "prompt": "I need a multi-agent system where one agent researches topics and another writes summaries",
+    "expected_keywords": ["root_agent", "sub_agents", "Runner", "description", "delegation", "research_agent", "writer_agent"],
+    "description": "Tests multi-agent setup with root coordinator and specialist agents"
+  },
+  {
+    "name": "database-session-persistence",
+    "prompt": "How do I persist my ADK agent's session state to a database?",
+    "expected_keywords": ["DatabaseSessionService", "database_path", "list_sessions", "create_session", "session_id"],
+    "description": "Tests knowledge of database-backed session persistence"
+  }
+]
